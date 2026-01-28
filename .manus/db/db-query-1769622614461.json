@@ -1,0 +1,19 @@
+{
+  "query": "SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME IN ('mensagens', 'arquivos', 'etapas');",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 449x3QEgwiBC1pQ.root --database BWEEBt9D4bHMBjjPrJnTJC --execute SELECT TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME IN ('mensagens', 'arquivos', 'etapas');",
+  "rows": [
+    {
+      "TABLE_NAME": "etapas"
+    },
+    {
+      "TABLE_NAME": "arquivos"
+    },
+    {
+      "TABLE_NAME": "mensagens"
+    }
+  ],
+  "messages": [],
+  "stdout": "TABLE_NAME\netapas\narquivos\nmensagens\n",
+  "stderr": "",
+  "execution_time_ms": 352
+}

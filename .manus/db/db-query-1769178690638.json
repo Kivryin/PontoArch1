@@ -1,0 +1,49 @@
+{
+  "query": "SHOW TABLES;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 449x3QEgwiBC1pQ.root --database BWEEBt9D4bHMBjjPrJnTJC --execute SHOW TABLES;",
+  "rows": [
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "__drizzle_migrations"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "arquitetos"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "arquivos"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "chatParticipantes"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "compromissos"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "etapas"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "fornecedores"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "mensagens"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "notificacoes"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "obraClientes"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "obraFornecedores"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "obras"
+    },
+    {
+      "Tables_in_BWEEBt9D4bHMBjjPrJnTJC": "users"
+    }
+  ],
+  "messages": [],
+  "stdout": "Tables_in_BWEEBt9D4bHMBjjPrJnTJC\n__drizzle_migrations\narquitetos\narquivos\nchatParticipantes\ncompromissos\netapas\nfornecedores\nmensagens\nnotificacoes\nobraClientes\nobraFornecedores\nobras\nusers\n",
+  "stderr": "",
+  "execution_time_ms": 358
+}

@@ -1,0 +1,9 @@
+{
+  "query": "DROP TABLE IF EXISTS mensagens; DROP TABLE IF EXISTS arquivos; DROP TABLE IF EXISTS etapas;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 449x3QEgwiBC1pQ.root --database BWEEBt9D4bHMBjjPrJnTJC --execute DROP TABLE IF EXISTS mensagens; DROP TABLE IF EXISTS arquivos; DROP TABLE IF EXISTS etapas;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1407
+}

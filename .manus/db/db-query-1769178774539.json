@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE fornecedores (id INT AUTO_INCREMENT PRIMARY KEY, userId INT NOT NULL, nomeEmpresa VARCHAR(255) NOT NULL, tipoServico ENUM('vidracaria', 'metalurgica', 'marcenaria', 'moveis', 'persianas', 'piso_vinilico', 'iluminacao', 'outros') NOT NULL, endereco TEXT, latitude DECIMAL(10, 8), longitude DECIMAL(11, 8), telefone VARCHAR(20), whatsapp VARCHAR(20), descricao TEXT, createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL, updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 449x3QEgwiBC1pQ.root --database BWEEBt9D4bHMBjjPrJnTJC --execute CREATE TABLE fornecedores (id INT AUTO_INCREMENT PRIMARY KEY, userId INT NOT NULL, nomeEmpresa VARCHAR(255) NOT NULL, tipoServico ENUM('vidracaria', 'metalurgica', 'marcenaria', 'moveis', 'persianas', 'piso_vinilico', 'iluminacao', 'outros') NOT NULL, endereco TEXT, latitude DECIMAL(10, 8), longitude DECIMAL(11, 8), telefone VARCHAR(20), whatsapp VARCHAR(20), descricao TEXT, createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL, updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 554
+}

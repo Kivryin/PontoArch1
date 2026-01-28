@@ -1,0 +1,9 @@
+{
+  "query": "DELETE FROM etapas WHERE obraId > 3; DELETE FROM obraFornecedores WHERE obraId > 3; DELETE FROM obraClientes WHERE obraId > 3; DELETE FROM mensagens WHERE obraId > 3; DELETE FROM arquivos WHERE obraId > 3; DELETE FROM eventos WHERE obraId > 3; DELETE FROM obras WHERE id > 3; DELETE FROM fornecedores WHERE id > 3;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 449x3QEgwiBC1pQ.root --database BWEEBt9D4bHMBjjPrJnTJC --execute DELETE FROM etapas WHERE obraId > 3; DELETE FROM obraFornecedores WHERE obraId > 3; DELETE FROM obraClientes WHERE obraId > 3; DELETE FROM mensagens WHERE obraId > 3; DELETE FROM arquivos WHERE obraId > 3; DELETE FROM eventos WHERE obraId > 3; DELETE FROM obras WHERE id > 3; DELETE FROM fornecedores WHERE id > 3;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 775
+}

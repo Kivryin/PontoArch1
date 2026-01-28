@@ -1,0 +1,9 @@
+{
+  "query": "ALTER TABLE obraFornecedores MODIFY COLUMN status ENUM('aguardando', 'em_andamento', 'concluido', 'cancelado') DEFAULT 'aguardando' NOT NULL, ADD COLUMN observacoes TEXT AFTER funcao;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 449x3QEgwiBC1pQ.root --database BWEEBt9D4bHMBjjPrJnTJC --execute ALTER TABLE obraFornecedores MODIFY COLUMN status ENUM('aguardando', 'em_andamento', 'concluido', 'cancelado') DEFAULT 'aguardando' NOT NULL, ADD COLUMN observacoes TEXT AFTER funcao;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1362
+}

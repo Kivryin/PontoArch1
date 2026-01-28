@@ -1,0 +1,8 @@
+{
+  "query": "ALTER TABLE obras ADD COLUMN imagemCapa TEXT AFTER endereco, ADD COLUMN clienteId INT AFTER arquitetoId, MODIFY COLUMN status ENUM('planejamento', 'em_andamento', 'pausada', 'concluida') DEFAULT 'planejamento' NOT NULL, MODIFY COLUMN dataInicio TIMESTAMP, MODIFY COLUMN dataPrevisaoTermino TIMESTAMP;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 449x3QEgwiBC1pQ.root --database BWEEBt9D4bHMBjjPrJnTJC --execute ALTER TABLE obras ADD COLUMN imagemCapa TEXT AFTER endereco, ADD COLUMN clienteId INT AFTER arquitetoId, MODIFY COLUMN status ENUM('planejamento', 'em_andamento', 'pausada', 'concluida') DEFAULT 'planejamento' NOT NULL, MODIFY COLUMN dataInicio TIMESTAMP, MODIFY COLUMN dataPrevisaoTermino TIMESTAMP;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1060 (42S21) at line 1: Duplicate column name 'clienteId'"
+  ]
+}

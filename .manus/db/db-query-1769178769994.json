@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, openId VARCHAR(64) NOT NULL UNIQUE, name TEXT, email VARCHAR(320), loginMethod VARCHAR(64), role ENUM('arquiteto', 'fornecedor', 'cliente') DEFAULT 'cliente' NOT NULL, phone VARCHAR(20), avatar TEXT, createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL, updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL, lastSignedIn TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 449x3QEgwiBC1pQ.root --database BWEEBt9D4bHMBjjPrJnTJC --execute CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, openId VARCHAR(64) NOT NULL UNIQUE, name TEXT, email VARCHAR(320), loginMethod VARCHAR(64), role ENUM('arquiteto', 'fornecedor', 'cliente') DEFAULT 'cliente' NOT NULL, phone VARCHAR(20), avatar TEXT, createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL, updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP NOT NULL, lastSignedIn TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 548
+}

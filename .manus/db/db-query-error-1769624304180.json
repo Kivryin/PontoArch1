@@ -1,0 +1,8 @@
+{
+  "query": "DELETE FROM obras WHERE id > 3; DELETE FROM fornecedores WHERE id > 3; DELETE FROM eventos WHERE id > 3; DELETE FROM etapas WHERE id > 9;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 449x3QEgwiBC1pQ.root --database BWEEBt9D4bHMBjjPrJnTJC --execute DELETE FROM obras WHERE id > 3; DELETE FROM fornecedores WHERE id > 3; DELETE FROM eventos WHERE id > 3; DELETE FROM etapas WHERE id > 9;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1451 (23000) at line 1: Cannot delete or update a parent row: a foreign key constraint fails (`bweebt9d4bhmbjjprjntjc`.`etapas`, CONSTRAINT `fk_1` FOREIGN KEY (`obraId`) REFERENCES `obras` (`id`))"
+  ]
+}

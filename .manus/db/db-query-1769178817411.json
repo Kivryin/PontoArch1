@@ -1,0 +1,9 @@
+{
+  "query": "ALTER TABLE obras ADD COLUMN imagemCapa TEXT AFTER endereco, ADD COLUMN dataPrevisaoTermino TIMESTAMP AFTER dataInicio, MODIFY COLUMN status ENUM('planejamento', 'em_andamento', 'pausada', 'concluida') DEFAULT 'planejamento' NOT NULL;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 449x3QEgwiBC1pQ.root --database BWEEBt9D4bHMBjjPrJnTJC --execute ALTER TABLE obras ADD COLUMN imagemCapa TEXT AFTER endereco, ADD COLUMN dataPrevisaoTermino TIMESTAMP AFTER dataInicio, MODIFY COLUMN status ENUM('planejamento', 'em_andamento', 'pausada', 'concluida') DEFAULT 'planejamento' NOT NULL;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1871
+}
